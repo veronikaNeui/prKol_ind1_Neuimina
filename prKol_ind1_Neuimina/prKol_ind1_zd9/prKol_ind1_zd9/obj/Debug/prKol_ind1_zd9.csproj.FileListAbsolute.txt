@@ -1,0 +1,11 @@
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\prKol_ind1_zd9\prKol_ind1_zd9\bin\Debug\prKol_ind1_zd9.exe.config
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\prKol_ind1_zd9\prKol_ind1_zd9\bin\Debug\prKol_ind1_zd9.exe
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\prKol_ind1_zd9\prKol_ind1_zd9\bin\Debug\prKol_ind1_zd9.pdb
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\prKol_ind1_zd9\prKol_ind1_zd9\obj\Debug\prKol_ind1_zd9.csproj.AssemblyReference.cache
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\prKol_ind1_zd9\prKol_ind1_zd9\obj\Debug\prKol_ind1_zd9.Form1.resources
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\prKol_ind1_zd9\prKol_ind1_zd9\obj\Debug\prKol_ind1_zd9.Properties.Resources.resources
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\prKol_ind1_zd9\prKol_ind1_zd9\obj\Debug\prKol_ind1_zd9.csproj.GenerateResource.cache
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\prKol_ind1_zd9\prKol_ind1_zd9\obj\Debug\prKol_ind1_zd9.csproj.CoreCompileInputs.cache
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\prKol_ind1_zd9\prKol_ind1_zd9\obj\Debug\prKol_ind1_zd9.exe
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\prKol_ind1_zd9\prKol_ind1_zd9\obj\Debug\prKol_ind1_zd9.pdb
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\prKol_ind1_zd9\prKol_ind1_zd9\obj\Debug\prKol_ind1_zd9.exe.config

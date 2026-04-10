@@ -1,0 +1,8 @@
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\prKol_ind1_zd8_Neuimina\prKol_ind1_zd8_Neuimina\bin\Debug\prKol_ind1_zd8_Neuimina.exe.config
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\prKol_ind1_zd8_Neuimina\prKol_ind1_zd8_Neuimina\bin\Debug\prKol_ind1_zd8_Neuimina.exe
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\prKol_ind1_zd8_Neuimina\prKol_ind1_zd8_Neuimina\bin\Debug\prKol_ind1_zd8_Neuimina.pdb
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\prKol_ind1_zd8_Neuimina\prKol_ind1_zd8_Neuimina\obj\Debug\prKol_ind1_zd8_Neuimina.csproj.AssemblyReference.cache
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\prKol_ind1_zd8_Neuimina\prKol_ind1_zd8_Neuimina\obj\Debug\prKol_ind1_zd8_Neuimina.csproj.CoreCompileInputs.cache
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\prKol_ind1_zd8_Neuimina\prKol_ind1_zd8_Neuimina\obj\Debug\prKol_ind1_zd8_Neuimina.exe
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\prKol_ind1_zd8_Neuimina\prKol_ind1_zd8_Neuimina\obj\Debug\prKol_ind1_zd8_Neuimina.pdb
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\prKol_ind1_zd8_Neuimina\prKol_ind1_zd8_Neuimina\obj\Debug\prKol_ind1_zd8_Neuimina.exe.config
